@@ -44,6 +44,3 @@ No public language data yet — building the first project in the open.
 </p>
 
 <a href="https://github.com/neeravthespy">GitHub</a>
-
-<p align="center"><sub>0day · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-
