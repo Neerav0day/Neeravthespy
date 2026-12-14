@@ -4,17 +4,16 @@
   <img src="https://www.gitskins.com/api/section/hero?username=neeravthespy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217872047%3Fu%3Da928b0a718a5a19e7dd926a6ea6fe8759502df88%26v%3D4" alt="neeravthespy hero visual" />
 </p>
 
-**0day** · Product-minded developer
+**0day** · Red Team Operator in Training
 
 ## Operating principles
 
-<pre><code>ROLE        = Product-minded developer
+<pre><code>ROLE        = Red Team Operator in Training
 LOCATION    = Canada 🇨🇦 
 PUBLIC_REPOS = 1
 COMMUNITY   = 0 followers</code></pre>
 
-Hi, I’m Neerav 
-I’m a student passionate about technology, cybersecurity. Also i building cool diy cybersecurity hardware projects for fun.
+I'm a student passionate about technology and cybersecurity. I love exploring the world of ethical hacking and building cool, fun DIY cybersecurity hardware projects while learning, experimenting, and collaborating with the open-source community.
 
 ## Uptime in motion
 
