@@ -29,14 +29,6 @@ I'm a student passionate about technology and cybersecurity. I love exploring th
 
 <p><code>0 contributions</code> · <code>0 day streak</code></p>
 
-## Infrastructure shipped
-
-- **[Neeravthespy](https://github.com/Neeravthespy/Neeravthespy)** — Featured public work · ⭐ 0
-
-## Platform toolkit
-
-No public language data yet — building the first project in the open.
-
 ## Keep it moving
 
 <p align="center">
